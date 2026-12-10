@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import EveryYearSchoolWorkspace from "./EveryYearSchoolWorkspace";
 
+export const dynamic = "force-static";
+
 export default function HomePage() {
   const contentDir = path.join(process.cwd(), "content");
   const masterIndexPath = path.join(contentDir, "index", "curriculum-master-index.json");
